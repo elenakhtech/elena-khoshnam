@@ -4,7 +4,7 @@ import { SectionHeading } from '@/components/section-heading'
 
 export function About() {
   return (
-    <section id="about" className="scroll-mt-20 bg-muted py-20 md:py-28">
+    <section id="about" className="bg-muted py-20 md:py-28">
       <div className="mx-auto max-w-5xl px-5 md:px-8">
         <SectionHeading eyebrow="A little about me" title="About" />
         <div className="max-w-3xl space-y-5 text-xl leading-relaxed text-pretty text-muted-foreground md:text-2xl">
@@ -25,7 +25,7 @@ export function About() {
 
 export function Contact() {
   return (
-    <section id="contact" className="scroll-mt-20 py-20 md:py-28">
+    <section id="contact" className="py-20 md:py-28">
       <div className="mx-auto max-w-5xl px-5 md:px-8">
         <div className="rounded-3xl bg-primary px-7 py-14 text-center text-primary-foreground md:px-12 md:py-20">
           <h2 className="text-4xl font-bold tracking-tight text-balance md:text-5xl">{"Let's connect"}</h2>

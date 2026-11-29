@@ -3,7 +3,7 @@ import { SectionHeading } from '@/components/section-heading'
 
 export function Skills() {
   return (
-    <section id="skills" className="scroll-mt-20 py-20 md:py-28">
+    <section id="skills" className="py-20 md:py-28">
       <div className="mx-auto max-w-5xl px-5 md:px-8">
         <SectionHeading eyebrow="What I work with" title="Skills" />
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
