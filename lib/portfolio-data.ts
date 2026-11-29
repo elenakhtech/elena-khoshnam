@@ -1,8 +1,7 @@
 export const GITHUB_URL = 'https://github.com/elenakhtech'
 export const LINKEDIN_URL = 'https://www.linkedin.com/in/elena-khoshnam-605aaa434/'
 
-// Replace with the ShowingPro Figma Make prototype URL once available.
-export const SHOWINGPRO_FIGMA_URL = ''
+export const SHOWINGPRO_FIGMA_URL = 'https://debug-yield-94379918.figma.site'
 
 export type Project = {
   title: string
@@ -88,6 +87,8 @@ export const skillGroups = [
       'Linux (command line, scripting)',
       'PowerShell',
       'VS Code',
+      'Figma (Figma Make)',
+      'Prototyping',
       'Microsoft Word',
       'Microsoft Excel',
       'Microsoft PowerPoint',
