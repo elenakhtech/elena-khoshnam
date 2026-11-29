@@ -6,7 +6,7 @@ export function Skills() {
     <section id="skills" className="scroll-mt-20 py-20 md:py-28">
       <div className="mx-auto max-w-5xl px-5 md:px-8">
         <SectionHeading eyebrow="What I work with" title="Skills" />
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {skillGroups.map((group) => (
             <div key={group.name} className="rounded-3xl border border-border bg-card p-7">
               <h3 className="text-xl font-semibold text-primary">{group.name}</h3>
@@ -14,7 +14,7 @@ export function Skills() {
                 {group.skills.map((skill) => (
                   <li
                     key={skill}
-                    className="rounded-full border border-border bg-muted px-4 py-2 text-base font-medium text-foreground"
+                    className="rounded-full border border-border bg-muted px-3.5 py-1.5 text-sm font-medium text-foreground"
                   >
                     {skill}
                   </li>

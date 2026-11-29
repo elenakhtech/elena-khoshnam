@@ -43,7 +43,54 @@ export const projects: Project[] = [
 ]
 
 export const skillGroups = [
-  { name: 'Programming', skills: ['Python', 'C++', 'Java', 'SQL'] },
-  { name: 'Tools', skills: ['Git', 'GitHub', 'Vercel', 'Claude Code', 'Figma'] },
-  { name: 'Data', skills: ['pandas', 'PostgreSQL', 'Data analysis'] },
+  {
+    name: 'Programming',
+    skills: ['Python (pandas)', 'C++ (object-oriented design)', 'Java', 'SQL'],
+  },
+  {
+    name: 'Software Development',
+    skills: [
+      'Git & GitHub',
+      'Branches & pull requests',
+      'Code review & issues',
+      'Vercel',
+      'GitHub Pages',
+      'pytest',
+      'Unit testing',
+    ],
+  },
+  {
+    name: 'AI-Assisted Development',
+    skills: ['Claude Code', 'CLAUDE.md project instructions', 'AI-assisted changes with human review'],
+  },
+  {
+    name: 'Data Engineering',
+    skills: [
+      'ETL pipelines',
+      'Data cleaning & validation',
+      'Automated data quality checks',
+      'PostgreSQL (Supabase)',
+      'SQLite',
+    ],
+  },
+  {
+    name: 'Data Analytics',
+    skills: [
+      'Predictive modeling (Random Forest)',
+      'Statistical analysis',
+      'Data visualization',
+      'SAS Studio',
+    ],
+  },
+  {
+    name: 'Tools',
+    skills: [
+      'Linux (command line, scripting)',
+      'PowerShell',
+      'VS Code',
+      'Microsoft Word',
+      'Microsoft Excel',
+      'Microsoft PowerPoint',
+    ],
+  },
 ]
