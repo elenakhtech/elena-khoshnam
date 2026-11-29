@@ -26,6 +26,7 @@ export function Projects() {
                 ))}
               </ul>
               <div className="mt-auto pt-7">
+                {project.link ? (
                 <a
                   href={project.link.href}
                   target="_blank"
@@ -36,6 +37,9 @@ export function Projects() {
                   <ArrowUpRight className="size-4" aria-hidden="true" />
                   <span className="sr-only">{`for ${project.title} (opens in a new tab)`}</span>
                 </a>
+                ) : project.note ? (
+                  <p className="text-sm font-medium text-muted-foreground">{project.note}</p>
+                ) : null}
               </div>
             </li>
           ))}

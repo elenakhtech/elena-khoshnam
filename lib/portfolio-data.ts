@@ -7,7 +7,8 @@ export type Project = {
   title: string
   description: string
   tags: string[]
-  link: { label: string; href: string }
+  link?: { label: string; href: string }
+  note?: string
 }
 
 export const projects: Project[] = [
@@ -38,6 +39,13 @@ export const projects: Project[] = [
       'A demo real estate listings page built with Claude Code using a branch and pull request workflow.',
     tags: ['JavaScript', 'Claude Code', 'GitHub'],
     link: { label: 'Code', href: 'https://github.com/elenakhtech/property-listings' },
+  },
+  {
+    title: 'Home Equity Loan Default Prediction',
+    description:
+      'A Random Forest model in SAS Studio that predicts home equity loan default with 89.93% accuracy and a KS statistic of 0.74, using property value, debt-to-income ratio, and credit history.',
+    tags: ['SAS Studio', 'Random Forest', 'Predictive Modeling'],
+    note: 'Class project · SAS Studio',
   },
 ]
 
