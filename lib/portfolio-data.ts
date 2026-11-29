@@ -44,7 +44,7 @@ export const projects: Project[] = [
 export const skillGroups = [
   {
     name: 'Programming',
-    skills: ['Python (pandas)', 'C++ (object-oriented design)', 'Java', 'SQL'],
+    skills: ['Python (pandas)', 'C++ (object-oriented design)', 'Java', 'SQL', 'Data Structures & Algorithms'],
   },
   {
     name: 'Software Development',
