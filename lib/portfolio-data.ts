@@ -89,9 +89,6 @@ export const skillGroups = [
       'VS Code',
       'Figma (Figma Make)',
       'Prototyping',
-      'Microsoft Word',
-      'Microsoft Excel',
-      'Microsoft PowerPoint',
     ],
   },
 ]
